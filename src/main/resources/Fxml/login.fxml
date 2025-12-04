@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Controllers.client.LoginController">
+    <Pane prefHeight="400.0" prefWidth="200.0" styleClass="root-side" stylesheets="@cssFile/login.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="400.0" AnchorPane.topAnchor="0.0">
+        <ImageView fitHeight="124.0" fitWidth="124.0" layoutX="38.0" layoutY="86.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@images/bank.png" />
+            </image>
+        </ImageView>
+        <Label layoutX="26.0" layoutY="216.0" prefHeight="22.0" prefWidth="148.0" text="Afghanistan Bank" textFill="WHITE">
+            <font>
+                <Font name="Times New Roman Bold" size="18.0" />
+            </font>
+        </Label>
+    </Pane>
+    <Pane layoutX="200.0" prefHeight="200.0" prefWidth="402.0" styleClass="root-main" stylesheets="@cssFile/login.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="200.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <children>
+          <Label fx:id="UserNameLbl" layoutX="28.0" layoutY="138.0" text="Payee Address:" textFill="#4a4a4a">
+              <font>
+                  <Font size="14.0" />
+              </font>
+          </Label>
+          <TextField fx:id="userName" layoutX="28.0" layoutY="158.0" prefHeight="36.0" prefWidth="350.0" promptText="Enter user Name" styleClass="text-field" stylesheets="@cssFile/login.css" />
+          <Label layoutX="28.0" layoutY="213.0" text="Password" textFill="#4a4a4a">
+              <font>
+                  <Font size="14.0" />
+              </font>
+          </Label>
+          <PasswordField fx:id="password" layoutX="28.0" layoutY="237.0" prefHeight="36.0" prefWidth="350.0" promptText="Enter user password" styleClass="password-field" stylesheets="@cssFile/login.css" />
+          <Button fx:id="acc_btn" layoutX="88.0" layoutY="309.0" mnemonicParsing="false" onAction="#LoginBtn" prefHeight="36.0" prefWidth="232.0" styleClass="login" stylesheets="@cssFile/login.css" text="Login" textFill="WHITE">
+              <font>
+                  <Font name="System Bold" size="15.0" />
+              </font>
+          </Button>
+         <Label fx:id="error_lbl" layoutX="74.0" layoutY="21.0" text=" " textAlignment="CENTER" textFill="#c90202">
+            <font>
+               <Font name="System Bold" size="14.0" />
+            </font>
+         </Label>
+         <ChoiceBox fx:id="acc_selector" layoutX="22.0" layoutY="76.0" prefHeight="43.0" prefWidth="200.0" styleClass="combo-box" stylesheets="@cssFile/login.css" />
+        </children>
+    </Pane>
+</AnchorPane>

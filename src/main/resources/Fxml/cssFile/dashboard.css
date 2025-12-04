@@ -1,0 +1,51 @@
+.card{
+     -fx-background-color: #032b1f;
+     -fx-background-radius: 12;
+     -fx-border-radius: 12;
+     -fx-border-width: 1;
+     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);
+     -fx-padding: 16;
+}
+
+.bar{
+    -fx-background-color: #ffffff;
+}
+.dotted-box {
+    -fx-background-color: transparent;
+    -fx-border-color: gray;                /* gray border */
+    -fx-border-style: dotted;              /* dotted border */
+    -fx-border-width: 2;                   /* thickness */
+    -fx-border-radius: 8;                  /* rounded corners (optional) */
+    -fx-padding: 10;
+}
+
+.text-field {
+    -fx-background-color: white;                /* white background */
+    -fx-text-fill: #222222;                     /* dark text */
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;                   /* rounded edges */
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 8 6 8;
+
+    /* Bottom shadow only */
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.25) , 4 , 0 , 0 , 2 );
+}
+.text-area {
+    -fx-background-color: white;
+    -fx-text-fill: #222222;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-padding: 6 8 6 8;
+
+    /* Bottom shadow only */
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.25) , 4 , 0 , 0 , 2 );
+}
+
+/* Remove weird inner background of TextArea (scroll + content box) */
+.text-area .content {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+}

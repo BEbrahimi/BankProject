@@ -1,0 +1,48 @@
+.bg{
+     -fx-background-color: white;
+}
+
+.bg-down {
+    -fx-background-color: white;
+    -fx-background-radius: 0 0 10 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 0, 3);
+}
+.btnMenu {
+    -fx-background-color: white;
+    -fx-text-fill: #222222;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 0, 3);
+    -fx-cursor: hand;
+    -fx-padding: 8 20 8 0;
+}
+.colorSmall-Btn {
+    -fx-background-color: #032b1f;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 0, 3);
+    -fx-cursor: hand;
+}
+
+
+.btnMenu:hover {
+    -fx-background-color: #f5f5f5;  /* slightly gray on hover */
+}
+
+/* Pressed effect */
+.btnMenu:pressed {
+    -fx-background-color: #e8e8e8;  /* darker gray when pressed */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 4, 0, 0, 1);
+}
+
+.colorSmall-Btn:pressed {
+    -fx-background-color: #e8e8e8;  /* darker gray when pressed */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 4, 0, 0, 1);
+}

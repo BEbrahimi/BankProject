@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Controllers.client.ProfileController">
+   <children>
+      <Pane layoutX="343.0" layoutY="31.0" prefHeight="635.0" prefWidth="414.0" styleClass="shadow-box" stylesheets="@../cssFile/profile.css">
+         <children>
+            <ImageView fx:id="profileImageView" fitHeight="106.0" fitWidth="103.0" layoutX="159.0" layoutY="35.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/default.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="fullName" contentDisplay="CENTER" layoutX="140.0" layoutY="152.0" prefHeight="27.0" prefWidth="141.0" text="Bashir Ebrahimi" textFill="#686868" textOverrun="CENTER_WORD_ELLIPSIS">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="53.0" layoutY="237.0" prefHeight="18.0" prefWidth="51.0" text="Name:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtName" layoutX="168.0" layoutY="231.0" prefHeight="32.0" prefWidth="214.0" styleClass="text-field" stylesheets="@../cssFile/login.css" />
+            <Label layoutX="53.0" layoutY="281.0" prefHeight="18.0" prefWidth="78.0" text="Last Name:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtLName" layoutX="168.0" layoutY="275.0" prefHeight="32.0" prefWidth="214.0" styleClass="text-field" stylesheets="@../cssFile/login.css" />
+            <Label layoutX="53.0" layoutY="324.0" prefHeight="18.0" prefWidth="103.0" text="Payee Address">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txt_pAddress" layoutX="168.0" layoutY="318.0" prefHeight="32.0" prefWidth="214.0" styleClass="text-field" stylesheets="@../cssFile/login.css" />
+            <Button fx:id="btn_update" layoutX="131.0" layoutY="510.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="159.0" styleClass="login" stylesheets="@../cssFile/login.css" text="Update Profile" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Button>
+            <Button fx:id="chooseFileButton" layoutX="131.0" layoutY="378.0" mnemonicParsing="false" prefHeight="20.0" prefWidth="159.0" text="Select New Image" textFill="#686868">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Label fx:id="imageName" layoutX="53.0" layoutY="420.0" prefHeight="20.0" prefWidth="330.0" text="Image Name: ">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

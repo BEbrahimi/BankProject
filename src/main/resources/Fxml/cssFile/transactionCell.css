@@ -1,0 +1,27 @@
+.cell_container{
+    -fx-background-color:#fff;
+    -fx-background-radius:10;
+    -fx-effect: dropshadow(three-pass-box, #DDD, 5,0,0,7)
+}
+
+.trans_date_lbl{
+    -fx-text-fill:#aaa;
+    -fx-font-weight:700;
+}
+
+.trans_VBox{
+    -fx-padding:5;
+}
+
+.trans_pAddress_lbl{
+    -fx-text-fill:#000;
+    -fx-font-weight:700;
+}
+
+.trans_amount_lbl{
+    -fx-text-fill:#fff;
+    -fx-font-weight:700;
+    -fx-padding:5;
+    -fx-background-color:#132A13;
+    -fx-background-radius:2;
+}

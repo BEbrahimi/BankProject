@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1160.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Controllers.Admin.DepositController">
+    <Pane layoutX="-36.0" layoutY="76.0" prefHeight="700.0" prefWidth="1160.0" styleClass="deposit_container" stylesheets="@../cssFile/deposit.css" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <TextField fx:id="pAddress_fld" layoutX="412.0" layoutY="84.0" prefHeight="35.0" prefWidth="288.0" styleClass="textBox" stylesheets="@../cssFile/deposit.css" />
+        <Label layoutX="204.0" layoutY="92.0" text="Search By Payee Address:" textFill="#545454">
+            <font>
+                <Font name="Times New Roman Bold" size="18.0" />
+            </font>
+        </Label>
+        <Button fx:id="search_btn" layoutX="776.0" layoutY="84.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="87.0" styleClass="BtnStyle" stylesheets="@../cssFile/deposit.css" text="Search" />
+        <ListView fx:id="result_listView" layoutX="18.0" layoutY="138.0" prefHeight="246.0" prefWidth="1138.0" styleClass="deposit_container" stylesheets="@../cssFile/deposit.css" />
+        <Line endX="1021.0" layoutX="115.0" layoutY="425.0" startX="-100.0" stroke="#082f20" strokeWidth="3.0" />
+        <Label layoutX="533.0" layoutY="443.0" text="Deposit Section" textFill="#545454">
+            <font>
+                <Font name="Times New Roman Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label layoutX="565.0" layoutY="472.0" text="Amount:" textFill="#545454">
+            <font>
+                <Font name="Times New Roman" size="16.0" />
+            </font>
+        </Label>
+        <TextField fx:id="amount_fld" layoutX="424.0" layoutY="505.0" prefHeight="35.0" prefWidth="288.0" styleClass="textBox" stylesheets="@../cssFile/deposit.css" />
+        <Button fx:id="deposit_btn" layoutX="550.0" layoutY="546.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="87.0" styleClass="BtnStyle" stylesheets="@../cssFile/deposit.css" text="Deposit" />
+    </Pane>
+</AnchorPane>

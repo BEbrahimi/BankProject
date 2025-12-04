@@ -1,0 +1,23 @@
+.deposit_container{
+    -fx-background-color:#EEEEEE;
+}
+
+.textBox{
+    -fx-pref-width:350;
+    -fx-pref-height:35;
+    -fx-background-color:#FFFFFF;
+    -fx-font-size:1.3em;
+    -fx-effect:dropshadow(three-pass-box, #AAAAAA,3,0,0,3)
+}
+
+.BtnStyle{
+        -fx-background-color: linear-gradient(to right, #132A13, #253F25);
+        -fx-effect: dropshadow(three-pass-box, #AAAAAA, 3, 0, 0, 3);
+        -fx-pref-width:120;
+        -fx-text-fill:#FFFFFF;
+        -fx-font-size:1.3em;
+
+}
+.BtnStyle:hover{
+    -fx-cursor:hand;
+}

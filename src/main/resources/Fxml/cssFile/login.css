@@ -1,0 +1,52 @@
+.root-side{
+     -fx-background-color: #032b1f;
+}
+.root-main{
+    -fx-background-color: #dcded9;
+}
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+/* Text inside the ComboBox */
+.combo-box .list-cell {
+    -fx-text-fill: black;            /* text color */
+    -fx-background-color: white;
+    -fx-font-size: 14px;
+}
+
+/* Remove focus border */
+.combo-box:focused {
+    -fx-border-color: transparent;
+    -fx-background-color: white;
+}
+
+/* Popup list styling */
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #e0e0e0;   /* light gray highlight */
+}
+.login{
+    -fx-background-color: #032b1f;
+    -fx-cursor: hand;
+
+}
+/* TextField / PasswordField */
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: black;
+    -fx-border-color: rgba(255,255,255,0.08);
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 8 6 8;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #1fa982; /* accent on focus */
+}

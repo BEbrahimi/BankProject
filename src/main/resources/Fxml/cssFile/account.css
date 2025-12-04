@@ -1,0 +1,23 @@
+
+.accounts_view_container{
+    -fx-background-color:#EEEEEE;
+}
+
+.accounts_view_container Text{
+    -fx-fill: #888888;
+    -fx-font-size:1.4em;
+}
+.accounts_view_container VBox{
+    -fx-border-width: 0 0 0 1;
+    -fx-border-color: #888888;
+    -fx-padding:10;
+    -fx-spacing:15;
+}
+.accounts_view_container VBox Text{
+    -fx-font-size:1.4em;
+}
+
+.accounts_view_container VBox Label{
+    -fx-font-size:1.4em;
+    -fx-font-weight:bold;
+}

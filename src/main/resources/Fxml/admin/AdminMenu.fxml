@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="800.0" maxWidth="200.0" minHeight="400.0" minWidth="200.0" prefHeight="700.0" prefWidth="200.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.Controllers.Admin.AdminMenuController">
+    <Pane prefHeight="692.0" prefWidth="200.0" stylesheets="@../cssFile/clientMenu.css" AnchorPane.bottomAnchor="8.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <styleClass>
+            <String fx:value="bg" />
+            <String fx:value="bg-down" />
+        </styleClass>
+        <ImageView fitHeight="129.0" fitWidth="90.0" layoutX="55.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../images/BankColor.png" />
+            </image>
+        </ImageView>
+        <Label layoutX="30.0" layoutY="111.0" text="Afghanistan Bank" textFill="#102513">
+            <font>
+                <Font name="Times New Roman Bold" size="18.0" />
+            </font>
+        </Label>
+        <Button fx:id="create_client_btn" layoutX="20.0" layoutY="157.0" mnemonicParsing="false" onAction="#addListener" prefHeight="46.0" prefWidth="166.0" styleClass="btnMenu" stylesheets="@../cssFile/clientMenu.css" text="Create Client">
+            <graphic>
+                <ImageView fitHeight="28.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/AddClient.png" />
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="client_btn" layoutX="20.0" layoutY="223.0" mnemonicParsing="false" onAction="#addListener" prefHeight="46.0" prefWidth="166.0" styleClass="btnMenu" stylesheets="@../cssFile/clientMenu.css" text="Client">
+            <graphic>
+                <ImageView fitHeight="28.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/ClientList.png" />
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="deposit_btn" layoutX="20.0" layoutY="288.0" mnemonicParsing="false" onAction="#addListener" prefHeight="46.0" prefWidth="166.0" styleClass="btnMenu" stylesheets="@../cssFile/clientMenu.css" text="Deposit">
+            <graphic>
+                <ImageView fitHeight="28.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/Deposit.png" />
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="logout_Btn" onAction="#addListener" layoutX="20.0" layoutY="353.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="166.0" styleClass="colorSmall-Btn" stylesheets="@../cssFile/clientMenu.css" text="Logout">
+            <graphic>
+                <ImageView fitHeight="28.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/logout1.png" />
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Line endX="100.0" layoutX="85.0" layoutY="427.0" startX="-65.5" stroke="#1b462d" strokeWidth="3.0" />
+    </Pane>
+</AnchorPane>
