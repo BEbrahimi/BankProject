@@ -71,7 +71,31 @@ Before running the project, ensure you have:
 ---
 
 ## 🛠 How to Run the Project
+### 🎥 Project Demo Video
 
+A complete explanation and live demonstration of this Bank Management System (Java, JavaFX & JDBC) project is available on YouTube.
+The video includes:
+
+1️⃣ Full system walkthrough
+
+2️⃣ JavaFX UI explanation
+
+3️⃣ JDBC database connectivity
+
+4️⃣ MySQL database structure
+
+5️⃣ Login & authentication flow
+
+6️⃣ Account creation and management
+
+7️⃣ Deposit, Withdraw & Transfer operations
+
+8️⃣ PIN change functionality
+
+9️⃣ Transaction history & E-Statement generation
+
+▶️ Watch the full video here:
+<a href="https://youtu.be/rZPURczWe6k" target="_blank"> <img src="https://img.youtube.com/vi/rZPURczWe6k/maxresdefault.jpg" alt="Bank Management System Demo Video" width="800"> </a>
 ### 1️⃣ Clone the repository
 ```bash
 git clone https://github.com/YourRepo/BankManagementSystem.git
